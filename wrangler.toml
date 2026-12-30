@@ -1,3 +1,5 @@
-name = "english-doc"
-pages_build_output_dir = "./build"
-compatibility_date = "2024-01-01"
+  name = "english-doc"
+  compatibility_date = "2024-01-01"
+
+  [assets]
+  directory = "./build"
